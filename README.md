@@ -178,3 +178,8 @@ After every sort: same record count; each original record appears exactly once w
 | Binary search says "No sorted file found" | Run a sorting option (2–8) first. |
 | Times differ between runs | Normal (JIT, CPU frequency, other programs). Use several runs and report the average. |
 | VS Code does not show Run button | Install the Extension Pack for Java and open the *folder* (not a single file). |
+## Dataset
+
+The dataset is available on Google Drive:
+
+[Download Dataset](https://drive.google.com/file/d/1VJnOomCO-aOCMLEKMYsBUSKtnDgJFS14/view?usp=sharing)

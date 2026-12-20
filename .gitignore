@@ -1,0 +1,6 @@
+bin/
+output/*.csv
+results/*
+!results/.gitkeep
+!output/.gitkeep
+*.class
